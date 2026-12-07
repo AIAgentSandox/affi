@@ -1537,15 +1537,6 @@
       "Tech Lead (docs)",
       "Chair (steering)"
     ],
-    "keithmattix": [
-      "Chair (ai-gateway)"
-    ],
-    "kflynn": [
-      "Chair (ai-gateway)"
-    ],
-    "kfswain": [
-      "Chair (ai-gateway)"
-    ],
     "klueska": [
       "Chair (device-management)"
     ],
@@ -1613,9 +1604,6 @@
     ],
     "neolit123": [
       "Chair (cluster-lifecycle)"
-    ],
-    "nirrozenbaum": [
-      "Chair (ai-gateway)"
     ],
     "omerap12": [
       "Tech Lead (autoscaling)"
@@ -1730,9 +1718,6 @@
     ],
     "upodroid": [
       "Tech Lead (k8s-infra)"
-    ],
-    "usize": [
-      "Chair (ai-gateway)"
     ],
     "verolop": [
       "Tech Lead (release)"
