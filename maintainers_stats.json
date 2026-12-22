@@ -1419,6 +1419,9 @@
       "Chair (node-identity)",
       "Chair (steering)"
     ],
+    "emilie358": [
+      "Tech Lead (autoscaling)"
+    ],
     "endocrimes": [
       "Chair (code-of-conduct)"
     ],
@@ -1487,9 +1490,6 @@
     ],
     "jeremyrickard": [
       "Chair (code-of-conduct)"
-    ],
-    "jmdeal": [
-      "Tech Lead (autoscaling)"
     ],
     "jmhbnz": [
       "Chair (etcd-operator)"
@@ -6368,6 +6368,23 @@
         }
       }
     },
+    "kubernetes-sigs/device-management": {
+      "date_generated": "2026-12-17",
+      "users": {
+        "johnbelamaric": {
+          "pr_comments": 4,
+          "devstats_score": 84
+        },
+        "klueska": {
+          "pr_comments": 0,
+          "devstats_score": 8
+        },
+        "pohly": {
+          "pr_comments": 2,
+          "devstats_score": 4690
+        }
+      }
+    },
     "kubernetes-sigs/devops-bench": {
       "date_generated": "2026-11-24",
       "users": {
@@ -8738,6 +8755,31 @@
         "windsonsea": {
           "pr_comments": 50,
           "devstats_score": 26
+        }
+      }
+    },
+    "kubernetes-sigs/kueue-addons": {
+      "date_generated": "2026-12-17",
+      "users": {
+        "j-skiba": {
+          "pr_comments": 0,
+          "devstats_score": 0
+        },
+        "mbobrovskyi": {
+          "pr_comments": 12,
+          "devstats_score": 3
+        },
+        "mimowo": {
+          "pr_comments": 1,
+          "devstats_score": 85
+        },
+        "sohankunkerkar": {
+          "pr_comments": 0,
+          "devstats_score": 97
+        },
+        "tenzen-y": {
+          "pr_comments": 0,
+          "devstats_score": 34
         }
       }
     },
@@ -11147,23 +11189,6 @@
         "xing-yang": {
           "pr_comments": 168,
           "devstats_score": 314
-        }
-      }
-    },
-    "kubernetes-sigs/wg-device-management": {
-      "date_generated": "2026-11-25",
-      "users": {
-        "johnbelamaric": {
-          "pr_comments": 4,
-          "devstats_score": 8
-        },
-        "klueska": {
-          "pr_comments": 0,
-          "devstats_score": 0
-        },
-        "pohly": {
-          "pr_comments": 2,
-          "devstats_score": 2
         }
       }
     },

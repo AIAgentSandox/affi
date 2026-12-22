@@ -88,6 +88,7 @@ kubernetes-sigs/custom-metrics-apiserver
 kubernetes-sigs/cve-feed-osv
 kubernetes-sigs/depstat
 kubernetes-sigs/descheduler
+kubernetes-sigs/device-management
 kubernetes-sigs/devops-bench
 kubernetes-sigs/discuss-theme
 kubernetes-sigs/downloadkubernetes
@@ -153,6 +154,7 @@ kubernetes-sigs/kubernetes-network-drivers
 kubernetes-sigs/kubespray
 kubernetes-sigs/kubetest2
 kubernetes-sigs/kueue
+kubernetes-sigs/kueue-addons
 kubernetes-sigs/kustomize
 kubernetes-sigs/kwok
 kubernetes-sigs/legacyflag
@@ -222,7 +224,6 @@ kubernetes-sigs/testgrid-json-exporter
 kubernetes-sigs/usage-metrics-collector
 kubernetes-sigs/verify-conformance
 kubernetes-sigs/vsphere-csi-driver
-kubernetes-sigs/wg-device-management
 kubernetes-sigs/windows-gmsa
 kubernetes-sigs/windows-operational-readiness
 kubernetes-sigs/windows-service-proxy
